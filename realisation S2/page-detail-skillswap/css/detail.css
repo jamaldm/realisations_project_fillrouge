@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #06141d;
+    color: #e8eef1;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    border-bottom: 1px solid #132a38;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.logo-icon {
+    color: #00d294;
+}
+
+.navbar nav a {
+    margin: 0 18px;
+    color: #9fb3bf;
+}
+
+.navbar nav a:hover {
+    color: #00d294;
+}
+
+/* boutons */
+.btn {
+    display: inline-block;
+    background-color: #00d294;
+    color: #06141d;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background-color: #00b07c;
+}
+
+.btn-vide {
+    background-color: transparent;
+    color: #00d294;
+    border: 1px solid #00d294;
+}
+
+.btn-vide:hover {
+    background-color: #00d294;
+    color: #06141d;
+}
+
+main {
+    width: 85%;
+    margin: auto;
+    padding-bottom: 60px;
+}
+
+.retour {
+    display: inline-block;
+    margin: 20px 0 30px;
+    color: #9fb3bf;
+    font-size: 14px;
+}
+
+.retour:hover {
+    color: #00d294;
+}
+
+/* profil */
+.profil {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.profil img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.profil h1 {
+    font-size: 36px;
+}
+
+.ville {
+    color: #00d294;
+    margin: 4px 0 18px;
+}
+
+.profil-texte p {
+    line-height: 1.7;
+    color: #c4d2da;
+    max-width: 600px;
+}
+
+.boutons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+/* boites */
+.boite {
+    background-color: #0b2230;
+    border-radius: 12px;
+    padding: 25px 30px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.competences {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.competences .boite {
+    flex: 1;
+}
+
+.competences li {
+    margin-left: 20px;
+    padding: 6px 0;
+    color: #c4d2da;
+}
+
+/* avis */
+.liste-avis {
+    display: flex;
+    gap: 25px;
+}
+
+.un-avis {
+    flex: 1;
+    background-color: #0b2230;
+    border-left: 3px solid #00d294;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.un-avis h4 {
+    display: inline;
+}
+
+.note {
+    float: right;
+    color: #00d294;
+    font-size: 14px;
+}
+
+.un-avis p {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #c4d2da;
+}
+
+/* footer (meme que la page d'accueil) */
+.footer {
+    background-color: #040d13;
+    padding: 60px 0 25px 0;
+    border-top: 1px solid #132a38;
+}
+
+.footer-container {
+    width: 85%;
+    margin: 0 auto 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-desc {
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 10px;
+}
+
+.footer-col h4 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.footer-col a {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.footer-col a:hover {
+    color: #00d294;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 25px;
+    border-top: 1px solid #0b2230;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* telephone */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px;
+    }
+    .navbar nav {
+        display: none;
+    }
+    .profil,
+    .competences,
+    .liste-avis {
+        flex-direction: column;
+    }
+    .profil {
+        text-align: center;
+    }
+    .boutons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .footer-container {
+        flex-direction: column;
+    }
+}
